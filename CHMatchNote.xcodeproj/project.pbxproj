@@ -6,17 +6,28 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F41A833D2E5721A200D971BF /* CHMatchNoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A833A2E5721A200D971BF /* CHMatchNoteApp.swift */; };
+		F41A833E2E5721A200D971BF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A833B2E5721A200D971BF /* ContentView.swift */; };
+		F41A833F2E5721A200D971BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F41A83382E5721A200D971BF /* Assets.xcassets */; };
+		F41A83462E57220300D971BF /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A83452E57220300D971BF /* AppRootView.swift */; };
+		F41A83482E57224B00D971BF /* TabItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A83472E57224B00D971BF /* TabItem.swift */; };
+		F41A834B2E572AA800D971BF /* generated.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A834A2E572AA800D971BF /* generated.swift */; };
+		F41A834D2E572FF700D971BF /* LiveMatchNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A834C2E572FF700D971BF /* LiveMatchNoteView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		F41A83292E57219200D971BF /* CHMatchNote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CHMatchNote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F41A83382E5721A200D971BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F41A83392E5721A200D971BF /* CHMatchNote.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CHMatchNote.entitlements; sourceTree = "<group>"; };
+		F41A833A2E5721A200D971BF /* CHMatchNoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CHMatchNoteApp.swift; sourceTree = "<group>"; };
+		F41A833B2E5721A200D971BF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F41A83452E57220300D971BF /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		F41A83472E57224B00D971BF /* TabItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabItem.swift; sourceTree = "<group>"; };
+		F41A834A2E572AA800D971BF /* generated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = generated.swift; sourceTree = "<group>"; };
+		F41A834C2E572FF700D971BF /* LiveMatchNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveMatchNoteView.swift; sourceTree = "<group>"; };
+		F41A834E2E5733B700D971BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		F41A832B2E57219200D971BF /* CHMatchNote */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CHMatchNote;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		F41A83262E57219200D971BF /* Frameworks */ = {
@@ -32,7 +43,7 @@
 		F41A83202E57219200D971BF = {
 			isa = PBXGroup;
 			children = (
-				F41A832B2E57219200D971BF /* CHMatchNote */,
+				F41A833C2E5721A200D971BF /* CHMatchNote */,
 				F41A832A2E57219200D971BF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +54,70 @@
 				F41A83292E57219200D971BF /* CHMatchNote.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F41A833C2E5721A200D971BF /* CHMatchNote */ = {
+			isa = PBXGroup;
+			children = (
+				F41A834E2E5733B700D971BF /* Info.plist */,
+				F41A833A2E5721A200D971BF /* CHMatchNoteApp.swift */,
+				F41A83392E5721A200D971BF /* CHMatchNote.entitlements */,
+				F41A83402E5721AE00D971BF /* Sources */,
+			);
+			path = CHMatchNote;
+			sourceTree = "<group>";
+		};
+		F41A83402E5721AE00D971BF /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F41A83422E5721BF00D971BF /* Features */,
+				F41A83412E5721B700D971BF /* Shared */,
+				F41A83432E5721CA00D971BF /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F41A83412E5721B700D971BF /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F41A83472E57224B00D971BF /* TabItem.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F41A83422E5721BF00D971BF /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F41A83492E572A2B00D971BF /* Misc */,
+				F41A83442E5721FB00D971BF /* Root */,
+				F41A833B2E5721A200D971BF /* ContentView.swift */,
+				F41A834C2E572FF700D971BF /* LiveMatchNoteView.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		F41A83432E5721CA00D971BF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F41A83382E5721A200D971BF /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F41A83442E5721FB00D971BF /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				F41A83452E57220300D971BF /* AppRootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		F41A83492E572A2B00D971BF /* Misc */ = {
+			isa = PBXGroup;
+			children = (
+				F41A834A2E572AA800D971BF /* generated.swift */,
+			);
+			path = Misc;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +134,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				F41A832B2E57219200D971BF /* CHMatchNote */,
 			);
 			name = CHMatchNote;
 			packageProductDependencies = (
@@ -109,6 +181,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F41A833F2E5721A200D971BF /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +192,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F41A833D2E5721A200D971BF /* CHMatchNoteApp.swift in Sources */,
+				F41A834B2E572AA800D971BF /* generated.swift in Sources */,
+				F41A834D2E572FF700D971BF /* LiveMatchNoteView.swift in Sources */,
+				F41A83462E57220300D971BF /* AppRootView.swift in Sources */,
+				F41A83482E57224B00D971BF /* TabItem.swift in Sources */,
+				F41A833E2E5721A200D971BF /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,10 +328,11 @@
 				CODE_SIGN_ENTITLEMENTS = CHMatchNote/CHMatchNote.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7P78886QQ9;
+				DEVELOPMENT_TEAM = QV73P46HRP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CHMatchNote/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -261,14 +341,14 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vinhpham.CHMatchNote.CHMatchNote;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinhpham.CHMatchNote;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -288,10 +368,11 @@
 				CODE_SIGN_ENTITLEMENTS = CHMatchNote/CHMatchNote.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7P78886QQ9;
+				DEVELOPMENT_TEAM = QV73P46HRP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CHMatchNote/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -300,14 +381,14 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vinhpham.CHMatchNote.CHMatchNote;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinhpham.CHMatchNote;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
